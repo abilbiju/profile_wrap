@@ -1,0 +1,5 @@
+{
+  "name": "GitWrap AI",
+  "description": "A Spotify Wrapped-style experience for your GitHub profile, powered by Gemini AI. Discover your coding personality, top languages, and hidden habits.",
+  "requestFramePermissions": []
+}
